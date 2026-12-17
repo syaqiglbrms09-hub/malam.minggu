@@ -1,9 +1,9 @@
 import { useState, useMemo, useEffect } from "react";
 import { gameRules } from "./data/games";
-import { products } from "./data/products";
+import { products } from "./data/produts";
 
-import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/Footer";
+import Navbar from "./components/layouts/Navbar";
+import Footer from "./components/layouts/Footer";
 import Toast from "./components/common/Toast";
 import CheckoutModal from "./components/modals/CheckoutModal";
 import HelpModal from "./components/modals/HelpModal";
