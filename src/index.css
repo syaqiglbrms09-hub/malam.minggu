@@ -1,21 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
-* { font-family: 'Inter', system-ui, sans-serif; }
-.font-display { font-family: 'Space Grotesk', 'Inter', sans-serif; }
-body { background: #060f16; color: white; }
-@keyframes flow {
-  0% { background-position: 0% 0%; }
-  25% { background-position: 100% 20%; }
-  50% { background-position: 80% 100%; }
-  75% { background-position: 20% 80%; }
-  100% { background-position: 0% 0%; }
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { background: #090d16; }
+  body { margin: 0; background: #090d16; color: #f8fafc; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+  button, input, select { font: inherit; }
+  button { -webkit-tap-highlight-color: transparent; }
 }
-.rgb-bg {
-  background: linear-gradient(115deg, #060f16, #0a1e2a, #0a2e2a, #0a2530, #071a2e, #060f16);
-  background-size: 300% 300%;
-  animation: flow 20s ease-in-out infinite;
-}
+
+@keyframes mmPop { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+.mm-menu { animation: mmPop .18s ease-out both; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
-.card { display: flex; flex-direction: column; height: 100%; }
-.card-footer { margin-top: auto; padding-top: 14px; }
