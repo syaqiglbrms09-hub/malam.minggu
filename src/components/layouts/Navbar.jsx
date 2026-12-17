@@ -7,7 +7,7 @@ export default function Navbar({ page, goPage, server, setServer, cartCount, men
     { id: "riwayat", label: "Riwayat" }, { id: "cart", label: `Keranjang (${cartCount})` },
   ];
   return (
-    <header className="sticky top-0 z-40 border-b border-[#26364f] bg-[#090d16]">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#090d16]/70 backdrop-blur-xl shadow-lg shadow-black/10">
       <div className="mx-auto max-w-[1240px] px-4">
         <div className="flex min-h-[58px] items-center gap-4">
           <button onClick={() => goPage("dashboard")} className="shrink-0 text-[20px] font-extrabold tracking-tight text-white sm:text-[22px]">malam<span className="text-blue-500">.</span><span className="text-blue-400">minggu</span></button>
