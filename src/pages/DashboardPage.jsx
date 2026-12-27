@@ -170,7 +170,7 @@ function GameCard({ game, openGame }) {
       onClick={() => openGame(game.name)}
       className="group relative w-[190px] overflow-hidden rounded-2xl bg-[#111c30] border border-transparent text-left shadow-lg transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:border-sky-400/60"
     >
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#18243a]">
+      <div className="relative aspect-[2.5/4] w-full overflow-hidden bg-[#18243a]">
         {/* GAME IMAGE */}
         <img
           src={game.img}
